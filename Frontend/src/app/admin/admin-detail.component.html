@@ -1,0 +1,17 @@
+<div *ngIf="isLoading">Loading...</div>
+<div *ngIf="!isLoading">
+  <h2>Edit Admin</h2>
+  <form (ngSubmit)="save()">
+    <label>Name: <input [(ngModel)]="admin.name" name="name"></label><br>
+    <label>Email: <input [(ngModel)]="admin.email" name="email"></label><br>
+    <label>Username: <input [(ngModel)]="admin.username" name="username"></label><br>
+    <label>Password: <input [(ngModel)]="admin.password" name="password" type="password"></label><br>
+    <label>Phone: <input [(ngModel)]="admin.phone" name="phone"></label><br>
+    <label>Role: <input [(ngModel)]="admin.role" name="role"></label><br>
+    <label>Department: <input [(ngModel)]="admin.department" name="department"></label><br>
+    <label>Address: <input [(ngModel)]="admin.address" name="address"></label><br>
+    <label>Status: <input [(ngModel)]="admin.status" name="status"></label><br>
+    <button type="submit">Save</button>
+    <button type="button" (click)="router.navigate(['/admins'])">Cancel</button>
+  </form>
+</div>

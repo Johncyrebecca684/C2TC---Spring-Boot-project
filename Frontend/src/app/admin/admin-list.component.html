@@ -1,0 +1,6 @@
+<h2>Admin List</h2>
+<ul>
+  <li *ngFor="let admin of admins">
+    <a [routerLink]="['/admins', admin.id]">{{ admin.name }}</a>
+  </li>
+</ul>
